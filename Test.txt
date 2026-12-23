@@ -3,4 +3,3 @@ I am learning git.
 I am from Kailali.
 I like to eat pizzas.
 I like to travel new places.
-This line shouldn't be committed.
